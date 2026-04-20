@@ -1,5 +1,17 @@
 # chat
 
+## 4.27.0
+
+### Minor Changes
+
+- 1e7c551: restore attachment fetchData after queue/debounce serialization
+- 9093292: add streaming options to thread.post() with platform-specific namespacing
+- 7e90d9c: Add Socket Mode support for environments behind firewalls that can't expose public HTTP endpoints, and add `{ action: "clear" }` modal response to close the entire modal view stack
+- bca4792: Allow `task_update` streaming chunks to include optional `details` text for Slack task cards
+- 37dbb4a: Add `thread.getParticipants()` to get unique human participants in a thread
+- 608d5f0: Add `chat.thread(threadId)` method to create Thread handles outside of webhook contexts
+- a8f2aab: Allow `plan.updateTask()` to target a specific task by ID via `{ id: taskId }` instead of always updating the last in_progress task
+
 ## 4.26.0
 
 ### Minor Changes
